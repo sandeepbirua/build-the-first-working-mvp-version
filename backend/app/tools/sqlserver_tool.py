@@ -1,0 +1,2 @@
+def metadata_query() -> str:
+    return "SELECT TABLE_SCHEMA, TABLE_NAME FROM INFORMATION_SCHEMA.TABLES;"
